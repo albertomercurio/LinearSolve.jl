@@ -94,7 +94,7 @@ LinearSolveSparspakExt = ["SparseArrays", "Sparspak"]
 
 [compat]
 AMDGPU = "1.2, 2"
-AlgebraicMultigrid = "1"
+AlgebraicMultigrid = "1, 2"
 AllocCheck = "0.2"
 Aqua = "0.8"
 ArrayInterface = "7.19"
